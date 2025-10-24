@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+    <link href="style.css" rel="stylesheet">
+    <title>Frontend Mentor | Contact form</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      .attribution { font-size: 11px; text-align: center; }
+      .attribution a { color: hsl(228, 45%, 44%); }
+    </style>
+  </head>
+  <body>
+    <section class="contact-form">
+      <form id="form" novalidate>
+        <h1>Contact Us</h1>
+
+        <div class="first-and-last-name">
+        
+          <div class="name-container">
+            <h3 class="title">First Name</h3>
+            <input type="text" name="firstname" class="input-field" id="firstname" required>
+            <p class="error-message" id="firstname-error">This field is required</p>
+          </div>
+        
+          <div class="name-container">
+            <h3 class="title">Last Name</h3>
+            <input type="text" name="lastname" class="input-field" id="lastname" required>
+            <p class="error-message" id="lastname-error">This field is required</p>
+          </div>
+
+        </div>
+
+        <h3 class="title">Email Address</h3>
+        <input type="email" name="email" class="input-field" id="email" placeholder="email@example.com" required>
+        <p class="error-message" id="email-error"> Please enter a valid email address </p>
+        
+        <h3 class="title">Query Type</h3>
+
+        <div class="radio-container">
+          <div class="radio-buttons">
+            <input type="radio" name="query-type" id="option1" class="radio-input" value="general-enquiry" required>       
+            <label for="option1">General Enquiry</label>
+          </div>
+          
+          <div class="radio-buttons">
+            <input type="radio" name="query-type" id="option2" class="radio-input" value="support-request" required>
+            <label for="option2">Support Request</label>
+          </div>
+        </div>
+        
+        <p class="error-message" id="radio-error">Please select a query type</p>
+
+        <h3 class="title">Message</h3>
+        <textarea name="message" id="message" rows="5" required></textarea>
+        <p class="error-message" id="message-error">This field is required</p>
+
+        <label for="consent">
+          <input type="checkbox" name="consent" id="consent" required>
+          I consent to being contacted by the team
+        </label>
+        <p class="error-message" id="checkbox-error">To submit this form, please consent to being contacted</p>
+
+        <button type="submit">Submit</button>
+      
+      </form>
+    </section>
+
+    <section class="success-message">
+      <div class="checkmark-icon">
+        <img src="assets/images/icon-success-check.svg" alt="success-icon">
+        <h3>Message Sent!</h3>
+      </div>
+      <p>Thanks for completing the form. We'll be in touch soon!</p>
+    </section>
+
+  </body>
+  <script src="script.js"></script>
+</html>

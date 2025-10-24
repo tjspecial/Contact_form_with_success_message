@@ -1,0 +1,230 @@
+@import url('https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+  word-break: break-word;
+  /* outline: 1px solid red; */
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -moz-text-size-adjust: none;
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+  -webkit-font-smoothing: antialiased;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+body, h1, h2, h3, h4, p,
+figure, blockquote, dl, dd {
+  margin-block-end: 0;
+}
+
+ul[role='list'],
+ol[role='list'] {
+  list-style: none;
+}
+
+body {
+  min-height: 100vh;
+  line-height: 1.5;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+h1, h2, h3, h4,
+button, input, label {
+  line-height: 1.1;
+}
+
+h1, h2,
+h3, h4 {
+  text-wrap: balance;
+}
+
+a:not([class]) {
+  text-decoration-skip-ink: auto;
+  color: currentColor;
+}
+
+img,
+picture {
+  max-width: 100%;
+  display: block;
+}
+
+input, button,
+textarea, select {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+textarea:not([rows]) {
+  min-height: 10em;
+}
+
+:target {
+  scroll-margin-block: 5ex;
+}
+
+body {
+  background-color: hsl(148, 38%, 91%);
+  position: relative;
+}
+
+.contact-form {
+  background-color: hsl(0, 0%, 100%);
+  border-radius: 10px;
+  margin: 2rem;
+  padding: 1rem;
+}
+
+h1 {
+  color: hsl(187, 24%, 22%);
+}
+
+h3.title {
+  margin-top: 1rem;
+  font-weight: 500;
+  color: hsl(187, 24%, 22%);
+}
+.input-field {
+  border: 1px solid hsl(187, 24%, 22%);
+  padding: 0.8rem;
+  border-radius: 10px;
+  margin-top: 0.5rem;
+  width: 100%;
+}
+
+.input-field:hover {
+  border: 2px solid hsl(169, 82%, 27%);
+  cursor: pointer;
+}
+
+.input-field:focus {
+  outline: 1px solid hsl(169, 82%, 27%);
+}
+
+.error-message {
+  color: hsl(0, 66%, 54%);
+  margin-top: 0.25rem;
+  margin-bottom: 0.25rem;
+  display: none;
+}
+
+.radio-buttons {
+  border: 1px solid hsl(187, 24%, 22%);
+  margin-top: 0.7rem;
+  padding: 0.7rem;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+input[type="radio"] {
+  transform: scale(1.5);
+  cursor: pointer;
+  margin-right: 0.5rem;
+  margin-left: 1rem;
+  cursor: pointer;  
+}
+
+input[type="radio"]:checked {
+  accent-color: hsl(169, 82%, 27%);
+}
+
+.radio-buttons:has(input[type="radio"]:checked) {
+  border: 1.5px solid hsl(169, 82%, 27%);
+  background-color: hsl(148, 38%, 91%);
+}
+
+textarea {
+  border: 1px solid hsl(187, 24%, 22%);
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 0.5rem;
+  padding: 0.5rem;
+}
+
+label {
+  cursor: pointer;
+}
+
+input[type="checkbox"] {
+  transform: scale(1.3);
+  margin-right: 0.5rem;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+input[type="checkbox"]:checked {
+  accent-color: hsl(169, 82%, 27%);
+}
+
+button {
+  background-color: hsl(169, 82%, 27%);
+  color: white;
+  width: 100%;
+  padding: 1rem;
+  margin-top: 2rem;
+  border-radius: 10px;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: hsla(170, 88%, 7%, 1.00);
+}
+
+.success-message {
+  background-color: hsl(187, 24%, 22%);
+  color: white;
+  padding: 1rem;
+  border-radius: 10px;
+  width: 75%;
+  margin: 2rem auto;
+  position: absolute;
+  top: -6%;
+  left: 13%;
+  display: none;
+}
+
+.checkmark-icon {
+  display: flex;
+  gap: 0.5rem;
+}
+
+@media screen and (min-width: 1024px) {
+  
+  .contact-form {
+    margin: 6rem;
+    padding: 2rem; 
+  }
+
+  .first-and-last-name {
+    display: flex;
+    gap: 1rem;
+    justify-content: space-between;
+  }
+
+  .name-container {
+    width: 100%;
+  }
+
+  .radio-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  .radio-buttons {
+    width: 100%;
+  }
+}
